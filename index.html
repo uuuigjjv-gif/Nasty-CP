@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="مهدی سی‌پی؛ معرفی بسته‌های CP کالاف دیوتی موبایل">
+<title>مهدی سی‌پی | MEHDI CP</title>
+<style>
+:root{--bg:#0b1020;--panel:#17233b;--panel2:#1d2b47;--text:#f4f7ff;--muted:#aebbd2;--gold:#ffd36a;--mint:#65e6c2;--line:#ffffff20}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0%,#24385d 0,transparent 34%),linear-gradient(180deg,#0b1020,#10182b);color:var(--text);font-family:Tahoma,Arial,sans-serif;line-height:1.8}
+.wrap{width:min(1080px,92%);margin:auto}header{padding:18px 0;border-bottom:1px solid var(--line)}.nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.brand{font-size:1.3rem;font-weight:900}.brand span{color:var(--mint)}.tag{display:inline-block;border:1px solid #65e6c255;color:var(--mint);border-radius:999px;padding:3px 11px;font-size:.82rem}
+.hero{padding:42px 0 30px;display:grid;grid-template-columns:1.25fr .75fr;gap:22px;align-items:center}h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.35;margin:10px 0}.muted,.note{color:var(--muted)}.hero-card{background:linear-gradient(145deg,#1d3152,#111a2d);border:1px solid var(--line);border-radius:25px;padding:25px;text-align:center}.coin{width:120px;height:120px;margin:auto auto 12px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#fff2b0,#f6bd3e 48%,#a65b13 75%);color:#4d2a05;font-weight:1000;font-size:2rem;border:7px solid #ffe49a;box-shadow:0 0 0 8px #f4bd3b22}
+section{padding:25px 0}h2{font-size:1.5rem;margin:0 0 15px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.product,.panel{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:18px;padding:17px}.product{display:flex;flex-direction:column;min-height:190px}.amount{font-size:1.35rem;font-weight:900;color:var(--gold)}.price{font-size:1.1rem;font-weight:800;margin-top:auto;padding:14px 0 8px}.btn{display:inline-block;text-align:center;border:0;border-radius:11px;padding:10px 15px;background:var(--mint);color:#082018;text-decoration:none;font-weight:900;cursor:pointer;font-family:inherit}.btn.secondary{background:#263957;color:var(--text);border:1px solid var(--line)}.btn.gold{background:var(--gold);color:#382600}.btnrow{display:flex;gap:8px;flex-wrap:wrap}.btnrow .btn{flex:1}.cols{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.field{width:100%;padding:12px;border:1px solid #ffffff30;background:#0d1629;color:var(--text);border-radius:10px;font:inherit;margin:5px 0 12px}.field::placeholder{color:#8f9db6}.notice{background:#352d1b;border:1px solid #ffd36a55;border-radius:12px;padding:12px;color:#ffe7ad}.status{min-height:28px;color:var(--mint);font-size:.92rem}.code{direction:ltr;display:inline-block;color:var(--mint);font-weight:900;letter-spacing:1px}.small{font-size:.82rem;color:var(--muted)}footer{margin-top:28px;border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:.88rem}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:500px){.grid,.cols{grid-template-columns:1fr}.product{min-height:160px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><div class="brand">مهدی <span>سی‌پی</span> | MEHDI CP</div><span class="tag">فروشگاه بسته‌های CP</span></div></header>
+<main class="wrap">
+<div class="hero"><div><span class="tag">Call of Duty: Mobile</span><h1>خرید بسته‌های CP</h1><p class="muted">بسته موردنظرت را انتخاب کن. برای ثبت سفارش، اطلاعات لازم را وارد کن و پیش از پرداخت، قیمت و موجودی را با پشتیبانی تأیید کن.</p><a class="btn" href="#packages">دیدن بسته‌ها</a></div><div class="hero-card"><div class="coin">CP</div><strong>MEHDI CP</strong><div class="muted">صفحه معرفی و ثبت درخواست سفارش</div></div></div>
+
+<section id="packages"><h2>بسته‌های CP</h2><div class="grid">
+<article class="product"><div class="amount">۱۶۳ CP</div><div class="price">۲۰۰٬۰۰۰ تومان</div><button class="btn" onclick="choose('163 CP','200,000 تومان')">خرید این بسته</button></article>
+<article class="product"><div class="amount">۱۸۰ CP</div><div class="price">۳۰۰٬۰۰۰ تومان</div><button class="btn" onclick="choose('180 CP','300,000 تومان')">خرید این بسته</button></article>
+<article class="product"><div class="amount">۱۲۰۰ CP</div><div class="price">۱٬۰۰۰٬۰۰۰ تومان</div><div class="small">به‌همراه آفر و یک اسکین Ghost</div><button class="btn" onclick="choose('1200 CP','1,000,000 تومان')">خرید این بسته</button></article>
+<article class="product"><div class="amount">۲۰۰۰ CP</div><div class="price">۲٬۰۰۰٬۰۰۰ تومان</div><button class="btn" onclick="choose('2000 CP','2,000,000 تومان')">خرید این بسته</button></article>
+<article class="product"><div class="amount">۳۳۰۰ CP</div><div class="price">۳٬۶۰۰٬۰۰۰ تومان</div><button class="btn" onclick="choose('3300 CP','3,600,000 تومان')">خرید این بسته</button></article>
+<article class="product"><div class="amount">۵۰۰۰ CP</div><div class="price">۴٬۰۰۰٬۰۰۰ تومان</div><button class="btn" onclick="choose('5000 CP','4,000,000 تومان')">خرید این بسته</button></article>
+<article class="product"><div class="amount">۱۸۰۰۰ CP</div><div class="price">۱۰٬۰۰۰٬۰۰۰ تومان</div><button class="btn" onclick="choose('18000 CP','10,000,000 تومان')">خرید این بسته</button></article>
+<article class="product"><span class="tag">پیشنهاد ویژه</span><div class="amount">۳۰۰۲ CP</div><div class="price">۴٬۰۰۰٬۰۰۰ تومان</div><div class="small">آفر ویژه</div><button class="btn" onclick="choose('3002 CP','4,000,000 تومان')">خرید این بسته</button></article>
+</div><p class="small">قیمت‌ها برای پیش‌نمایش بر اساس فهرست فعلی درج شده‌اند؛ پیش از پرداخت، قیمت نهایی و موجودی را از پشتیبانی تأیید کن.</p></section>
+
+<section id="order"><h2>ثبت درخواست سفارش</h2><div class="panel">
+<label>بسته انتخاب‌شده</label><input id="pack" class="field" placeholder="روی «خرید این بسته» بزن" readonly>
+<label>قیمت اعلام‌شده</label><input id="price" class="field" placeholder="پس از انتخاب بسته نمایش داده می‌شود" readonly>
+<label>UID بازی</label><input id="uid" class="field" placeholder="UID کالاف دیوتی موبایل">
+<label>راه ارتباطی (اختیاری)</label><input id="contact" class="field" placeholder="شماره یا آیدی پیام‌رسان">
+<label>کد تخفیف</label><input id="coupon" class="field" placeholder="در صورت داشتن کد تخفیف وارد کن">
+<div class="notice">کد 11776 به‌عنوان کد تخفیف اعلام شده است. مقدار تخفیف و اعتبار آن باید توسط پشتیبانی تأیید شود.</div>
+<p class="small">این فرم فعلاً اطلاعات را روی سرور ذخیره نمی‌کند. برای ارسال درخواست، دکمه زیر پیام آماده را در تلگرام باز می‌کند.</p>
+<button class="btn" onclick="sendOrder()">ارسال درخواست در تلگرام</button><div id="orderStatus" class="status"></div>
+</div></section>
+
+<section id="payment"><h2>روش‌های پرداخت</h2><div class="cols">
+<article class="panel"><h3>پرداخت آنلاین</h3><p class="muted">پس از اتصال درگاه معتبر و تأیید صاحب حساب، لینک پرداخت امن در این قسمت قرار می‌گیرد.</p><button class="btn secondary" disabled>درگاه هنوز متصل نشده</button></article>
+<article class="panel"><h3>کارت‌به‌کارت</h3><p class="muted">اطلاعات کارت در این نسخه عمومی نمایش داده نمی‌شود. برای دریافت روش پرداخت امن و تأییدشده با پشتیبانی هماهنگ کن.</p><a class="btn secondary" href="https://t.me/Aase1212" target="_blank" rel="noopener">درخواست راهنمای پرداخت</a></article>
+</div><p class="small">هرگز رمز کارت، CVV2، تاریخ انقضا یا رمز یک‌بارمصرف را در فرم سایت وارد نکن.</p></section>
+
+<section id="tracking"><h2>پیگیری سفارش</h2><div class="panel"><label>کد سفارش</label><input id="trackCode" class="field" placeholder="کد سفارش را وارد کن"><button class="btn gold" onclick="track()">بررسی کد</button><div id="trackStatus" class="status"></div><p class="small">کدهای نمونه اعلام‌شده: <span class="code">123456</span>، <span class="code">654123</span>، <span class="code">9874562</span>. وضعیت زنده سفارش نیازمند اتصال به سامانه سفارش‌هاست.</p></div></section>
+
+<section id="support"><h2>تماس و پشتیبانی</h2><div class="cols"><article class="panel"><strong>شماره تماس اعلام‌شده</strong><p><a class="code" href="tel:09223254852">09223254852</a></p><p class="small">پیش از انتشار عمومی، مالکیت و اجازه نمایش شماره را بررسی کن.</p></article><article class="panel"><strong>آیدی پشتیبانی</strong><p><a class="code" href="https://t.me/Aase1212" target="_blank" rel="noopener">@Aase1212</a></p></article></div></section>
+</main>
+<footer><div class="wrap">© MEHDI CP — نسخه اولیه سایت. پرداخت واقعی، ذخیره سفارش و پیگیری زنده تا زمان اتصال سرویس‌های مربوطه فعال نیستند.</div></footer>
+<script>
+function choose(p,pr){document.getElementById('pack').value=p;document.getElementById('price').value=pr;document.getElementById('order').scrollIntoView({behavior:'smooth'});}
+function sendOrder(){let p=document.getElementById('pack').value,pr=document.getElementById('price').value,uid=document.getElementById('uid').value.trim(),ct=document.getElementById('contact').value.trim(),cp=document.getElementById('coupon').value.trim();if(!p||!uid){document.getElementById('orderStatus').textContent='لطفاً ابتدا بسته را انتخاب و UID بازی را وارد کن.';return;}let msg='درخواست سفارش MEHDI CP%0Aبسته: '+encodeURIComponent(p)+'%0Aقیمت: '+encodeURIComponent(pr)+'%0AUID: '+encodeURIComponent(uid)+'%0Aراه ارتباطی: '+encodeURIComponent(ct)+'%0Aکد تخفیف: '+encodeURIComponent(cp);document.getElementById('orderStatus').textContent='تلگرام باز می‌شود؛ پیام را بررسی و خودت ارسال کن.';window.open('https://t.me/Aase1212?text='+msg,'_blank');}
+function track(){let c=document.getElementById('trackCode').value.trim();let el=document.getElementById('trackStatus');if(!c){el.textContent='کد سفارش را وارد کن.';return;}el.textContent='برای مشاهده وضعیت واقعی این کد، باید سامانه سفارش به سایت متصل شود. فعلاً از پشتیبانی پیگیری کن.';}
+</script>
+</body></html>
